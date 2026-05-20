@@ -1,0 +1,4 @@
+LOAD orders
+PRINT orders
+Result <- GROUP BY payment_method_id FROM orders HAVING AVG(total_amount) > 2000 RETURN AVG(total_amount)
+PRINT Result
